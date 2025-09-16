@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Book Cylinder - Online Gas Booking</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a> 
+      <a href="book.html">Book Cylinder</a> 
+      <a href="status.html">Booking Status</a>  
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Book a New Cylinder</h2>
+    <form action="thankyou.html" method="get">
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="customerid">Customer ID:</label><br>
+      <input type="text" id="customerid" name="customerid"><br><br>
+
+      <label for="address">Delivery Address:</label><br>
+      <textarea id="address" name="address" rows="3" cols="40"></textarea><br><br>
+
+      <label for="phone">Mobile Number:</label><br>
+      <input type="tel" id="phone" name="phone" required><br><br>
+
+      <label>Delivery Slot:</label><br>
+      <input type="radio" name="slot" value="Morning"> Morning<br>
+      <input type="radio" name="slot" value="Afternoon"> Afternoon<br>
+      <input type="radio" name="slot" value="Evening"> Evening<br><br>
+
+      <input type="submit" value="Book Now">
+    </form>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2025 Online Gas Booking System</p>
+  </footer>
+</body>
+</html>

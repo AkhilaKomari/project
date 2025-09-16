@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Booking Status - Online Gas Booking</title>
+</head>
+<body>
+  <header>
+    <h1>Online Gas Booking System</h1>
+    <nav>
+      <a href="index.html">Home</a> 
+      <a href="book.html">Book Cylinder</a> 
+      <a href="status.html">Booking Status</a> 
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <h2>Check Booking Status</h2>
+    <form action="status.html" method="get">
+      <label for="bookingid">Booking ID:</label>
+      <input type="text" id="bookingid" name="bookingid" required>
+      <input type="submit" value="Check">
+    </form>
+
+    <h3>Sample Records</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <tr>
+        <th>Booking ID</th><th>Name</th><th>Status</th><th>Delivery Date</th>
+      </tr>
+      <tr>
+        <td>BK101</td><td>Arjun</td><td>Confirmed</td><td>15-Sep-2025</td>
+      </tr>
+      <tr>
+        <td>BK102</td><td>Anjali</td><td>Pending</td><td>--</td>
+      </tr>
+    </table>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2025 Online Gas Booking System</p>
+  </footer>
+</body>
+</html>
